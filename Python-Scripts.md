@@ -1,1 +1,3 @@
-to add useful python scripts to save time
+## One-liners
+`if x > 8:
+y = 999`
