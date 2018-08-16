@@ -1,6 +1,5 @@
 # What should I expect from this page?
-This page contains python scripts that might be useful in your next project.   
-They are mostly from the articles or blogs I've read throughout my learning journey. You can also find some scripts that I wrote specifically to help me out in the problems I've come across.
+This page contains xxxx
 
 ## Probability
 ### Binomial Distribution,
@@ -17,5 +16,12 @@ the number of outcomes we want:
 and   
 
 the probability of each outcome:   
-![](https://latex.codecogs.com/gif.latex?p^{k}(1-p)^{n-k})
+![](https://latex.codecogs.com/gif.latex?p^{k}(1-p)^{n-k})  
+
+where  
+
+_p_ is the probability of each choice we want  
+_k_ is the number of choices we want  
+_n_ is the total number of choices  
+
 
