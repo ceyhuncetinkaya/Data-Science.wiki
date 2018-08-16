@@ -1,5 +1,5 @@
 # What should I expect from this page?
-This page contains xxxx
+This page contains statistical foundations for data science
 
 ## Probability
 ### Binomial Distribution
@@ -8,9 +8,9 @@ In binomial distribution
 * There are only two possible outcomes at each trial
 * The probability of "success" in each trial is constant  
 
-_p_ is the probability of each choice we want  
-_k_ is the number of choices we want  
-_n_ is the total number of choices
+_n_ independent trials    
+probability of _k_ successes out of _n_  
+each has probability _p_ of success  
 
 so    
 
