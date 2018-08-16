@@ -8,11 +8,12 @@ In binomial distribution
 * There are only two possible outcomes at each trial
 * The probability of "success" in each trial is constant  
 
-_n_ independent trials    
-probability of _k_ successes out of _n_  
+_n_ independent trials      
 each has probability _p_ of success  
+probability of _k_ successes out of _n_ is   
+A x B  
 
-so    
+where    
 
 the number of outcomes we want, A is:   
 ![](https://latex.codecogs.com/gif.latex?\frac{n!}{k!&space;(n-k)!})  
