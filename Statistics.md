@@ -15,12 +15,12 @@ A x B
 
 where    
 
-the number of outcomes we want, A is:   
+the number of outcomes we want, A, is:   
 ![](https://latex.codecogs.com/gif.latex?\frac{n!}{k!&space;(n-k)!})  
 
 and   
 
-the probability of each outcome, B is:   
+the probability of each outcome, B, is:   
 ![](https://latex.codecogs.com/gif.latex?p^{k}(1-p)^{n-k})   
 
 **For example:**   
