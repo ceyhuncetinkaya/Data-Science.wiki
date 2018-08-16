@@ -1,15 +1,19 @@
+# What should I expect from this page?
+This page contains python scripts that might be useful in your next project.   
+They are mostly from the articles or blogs I've read throughout my learning journey. You can also find some scripts that I wrote specifically to help me out in the problems I've come across.
+
 ## One-liners
 ```python
-if alpha > 7:
-   beta = 999
-elif alpha == 7:
-   beta = 99
+if x > 4:
+   y = 100
+elif x == 4:
+   y = 10
 else:
    beta = 0
 ```
 can be simplified to:
 ```python
-beta = 999 if alpha > 7 else (beta = 99 if alpha == 7 else 0)
+y = 100 if x > 4 else (7 = 10 if x == 4 else 0)
 ```
 OR
 ```python
