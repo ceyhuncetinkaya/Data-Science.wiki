@@ -22,3 +22,5 @@ can be simplified to:
 ```python
 doubled = [num * 2 for num in lst]
 ```
+***
+## String Manipulations
