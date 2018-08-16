@@ -14,12 +14,12 @@ _n_ is the total number of choices
 
 so    
 
-the number of outcomes we want, A:   
+the number of outcomes we want, A is:   
 ![](https://latex.codecogs.com/gif.latex?\frac{n!}{k!&space;(n-k)!})  
 
 and   
 
-the probability of each outcome, B:   
+the probability of each outcome, B is:   
 ![](https://latex.codecogs.com/gif.latex?p^{k}(1-p)^{n-k})   
 
 **For example:**   
