@@ -15,7 +15,7 @@ can be simplified to:
 ```python
 y = 100 if x > 4 else (7 = 10 if x == 4 else 0)
 ```
-OR
+or
 ```python
 lst = [1, 2, 3]
 doubled  = []
