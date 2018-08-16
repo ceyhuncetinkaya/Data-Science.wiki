@@ -35,6 +35,8 @@ P(X=k) = A x B
 ![](https://latex.codecogs.com/gif.latex?E\left&space;(&space;x&space;\right&space;)&space;=&space;np)  
 So you have _n_ independent trials each with the probability of success _p_, the mean is _n_ times _p_.
 * And then the spread of that distribution, the spread of the binomial, the variance of it is  
-![](https://latex.codecogs.com/gif.latex?Var\left&space;(&space;x&space;\right&space;)&space;=&space;np(1-p)) 
+![](https://latex.codecogs.com/gif.latex?Var\left&space;(&space;x&space;\right&space;)&space;=&space;np(1-p))  
+
+### Binomial Distribution Examples
 
 
