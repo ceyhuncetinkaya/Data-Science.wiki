@@ -37,4 +37,7 @@ So you have _n_ independent trials each with the probability of success _p_, the
 * And then the spread of that distribution, the spread of the binomial, the variance of it is  
 ![](https://latex.codecogs.com/gif.latex?Var\left&space;(&space;x&space;\right&space;)&space;=&space;np(1-p))  
 
+### Poisson Distributions  
+
+
 
