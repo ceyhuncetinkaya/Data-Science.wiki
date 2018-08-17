@@ -2,7 +2,7 @@
 This page contains statistical foundation for data science.
 
 ## Probability
-### Binomial Distribution
+### A. Binomial Distribution
 In binomial distribution;
 * Trials are independent
 * There are only two possible outcomes at each trial
@@ -37,10 +37,20 @@ So you have _n_ independent trials each with the probability of success _p_, the
 * And then the spread of that distribution, the spread of the binomial, the variance of it is  
 ![](https://latex.codecogs.com/gif.latex?Var\left&space;(&space;x&space;\right&space;)&space;=&space;np(1-p))  
 
-### Poisson Distributions  
+### B. Poisson Distributions  
 The Poisson distribution is a limiting version of the binomial distribution, when   
 ![](https://latex.codecogs.com/gif.latex?np\rightarrow&space;\lambda)    
-![](https://latex.codecogs.com/gif.latex?P(X=x)=\frac{e^{-\lambda&space;}}{x!}\lambda^{x}) 
+![](https://latex.codecogs.com/gif.latex?P(X=x)=\frac{e^{-\lambda&space;}}{x!}\lambda^{x})   
+* Poisson distribution is useful for modeling rare events  
+* Useful for modeling waiting times for independent events
+
+**Interesting Facts**  
+* The mean is  
+![](https://latex.codecogs.com/gif.latex?E(X)=\lambda)  
+* The spread is  
+![](https://latex.codecogs.com/gif.latex?Var(X)=\lambda)   
+
+### C. Continuous Probability Distributions   
 
 
 
