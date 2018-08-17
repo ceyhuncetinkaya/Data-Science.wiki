@@ -38,6 +38,9 @@ So you have _n_ independent trials each with the probability of success _p_, the
 ![](https://latex.codecogs.com/gif.latex?Var\left&space;(&space;x&space;\right&space;)&space;=&space;np(1-p))  
 
 ### Poisson Distributions  
+The Poisson distribution is a limiting version of the binomial distribution, when   
+![](https://latex.codecogs.com/gif.latex?np\rightarrow&space;\lambda)    
+![](https://latex.codecogs.com/gif.latex?P(X=x)=\frac{e^{-\lambda&space;}}{x!}\lambda^{x}) 
 
 
 
