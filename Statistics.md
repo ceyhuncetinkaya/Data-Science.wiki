@@ -1,5 +1,5 @@
 # What should I expect from this page?
-This page contains statistical foundations for data science.
+This page contains statistical foundation for data science.
 
 ## Probability
 ### Binomial Distribution
