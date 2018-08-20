@@ -1,7 +1,3 @@
-# What should I expect from this page?
-This page contains statistical foundation for data science.
-
-## Probability
 ### A. Binomial Distribution
 In binomial distribution;
 * Trials are independent
