@@ -1,3 +1,8 @@
+You are gonna tell a story of your data set by creating
+* Histogram
+* Bar Chart (good for summarizing data within categories)
+* Pareto Chart (bar chart in order)
+
 ### A. Binomial Distribution
 In binomial distribution;
 * Trials are independent
